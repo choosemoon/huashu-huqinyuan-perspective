@@ -27,16 +27,17 @@
 ### 方法一：通过 WorkBuddy 一键安装（推荐）
 
 ```
-/skill install https://github.com/你的用户名/huashu-huqinyuan-perspective
+/skill install https://github.com/choosemoon/huashu-huqinyuan-perspective
 ```
 
 ### 方法二：手动安装
 
 ```bash
-# 1. 克隆本仓库
-git clone https://github.com/你的用户名/huashu-huqinyuan-perspective.git ~/.workbuddy/skills/huashu-huqinyuan-perspective/
+# 克隆本仓库
+git clone https://github.com/choosemoon/huashu-huqinyuan-perspective.git \
+  ~/.workbuddy/skills/huashu-huqinyuan-perspective/
 
-# 2. 重启 WorkBuddy 使 Skill 生效
+# 重启 WorkBuddy 使 Skill 生效
 ```
 
 ## 使用示例
